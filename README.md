@@ -45,6 +45,7 @@ This project presents an interactive Power BI dashboard built using the Supersto
 ## Files Included
 
 - Superstore Sales Dashboard.pbix
+- Sample-Superstore.csv
 - Dashboard_Screenshots
 - Visual Summary.docx
 - README.md
